@@ -1,0 +1,7 @@
+{
+  "name": "NewsAccess",
+  "description": "An accessibility-first news aggregator featuring a Card-Based UI and GenAI-powered 'Smart Brief' summaries, designed for users with visual, motor, and cognitive disabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
